@@ -88,6 +88,75 @@
         .page-title { color: var(--dark-brown); font-weight: 700; }
         
         .footer-book { background: linear-gradient(135deg, var(--dark-brown) 0%, #3D1E0A 100%); }
+        
+        /* ===== RESPONSIVE STYLES ===== */
+        @media (max-width: 991.98px) {
+            .navbar-book {
+                padding: 0.8rem 1rem;
+            }
+            
+            .navbar-book .navbar-brand {
+                font-size: 1.3rem !important;
+                max-width: 280px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .navbar-book {
+                padding: 0.5rem 1rem;
+            }
+            
+            .navbar-book .navbar-brand {
+                font-size: 1rem !important;
+                max-width: 200px;
+            }
+            
+            .navbar-book .navbar-brand i {
+                display: none;
+            }
+            
+            .navbar-book .navbar-collapse {
+                background: linear-gradient(135deg, var(--dark-brown) 0%, var(--primary-brown) 100%);
+                padding: 1rem;
+                border-radius: 0 0 12px 12px;
+                margin-top: 0.5rem;
+            }
+            
+            .sidebar-card {
+                margin-bottom: 1.5rem;
+            }
+            
+            .order-card .card-body {
+                padding: 1rem;
+            }
+            
+            .page-title {
+                font-size: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .navbar-book .navbar-brand {
+                font-size: 0.9rem !important;
+                max-width: 160px;
+            }
+            
+            .order-card .card-header {
+                padding: 0.75rem 1rem;
+            }
+            
+            .page-title {
+                font-size: 1.3rem;
+            }
+            
+            .btn {
+                padding: 0.5rem 0.75rem;
+                font-size: 0.85rem;
+            }
+        }
     </style>
 </head>
 <body>
@@ -123,6 +192,7 @@
                             <li><a class="dropdown-item" href="${pageContext.request.contextPath}/profile"><i class="fas fa-user me-2"></i>My Profile</a></li>
                             <li><a class="dropdown-item active" href="${pageContext.request.contextPath}/my-orders"><i class="fas fa-box me-2"></i>My Orders</a></li>
                             <li><a class="dropdown-item" href="${pageContext.request.contextPath}/sell-book"><i class="fas fa-book me-2"></i>Sell Books</a></li>
+                            <li><a class="dropdown-item" href="${pageContext.request.contextPath}/feedback"><i class="fas fa-comments me-2"></i>Feedback</a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item" href="${pageContext.request.contextPath}/logout"><i class="fas fa-sign-out-alt me-2"></i>Logout</a></li>
                         </ul>
@@ -154,6 +224,9 @@
                         </a>
                         <a href="${pageContext.request.contextPath}/sell-book" class="list-group-item list-group-item-action">
                             <i class="fas fa-book me-2"></i>Sell Books
+                        </a>
+                        <a href="${pageContext.request.contextPath}/feedback" class="list-group-item list-group-item-action">
+                            <i class="fas fa-comments me-2"></i>Feedback
                         </a>
                     </div>
                 </div>

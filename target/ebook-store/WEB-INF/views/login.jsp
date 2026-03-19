@@ -403,6 +403,104 @@
             color: var(--golden);
             font-size: 1.2rem;
         }
+        
+        /* ===== RESPONSIVE STYLES ===== */
+        @media (max-width: 991.98px) {
+            .navbar {
+                padding: 0.8rem 1rem;
+            }
+            
+            .navbar-brand {
+                font-size: 1.3rem !important;
+                max-width: 280px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            
+            .login-container {
+                padding: 2rem 0;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .navbar {
+                padding: 0.5rem 1rem;
+            }
+            
+            .navbar-brand {
+                font-size: 1rem !important;
+                max-width: 200px;
+            }
+            
+            .navbar-brand i {
+                display: none;
+            }
+            
+            .login-header {
+                padding: 1.5rem 1rem;
+            }
+            
+            .login-header h4 {
+                font-size: 1.5rem;
+            }
+            
+            .login-header .book-icon {
+                font-size: 2rem;
+            }
+            
+            .login-body {
+                padding: 2rem 1.5rem 1.5rem;
+            }
+            
+            .role-btn {
+                padding: 0.8rem;
+            }
+            
+            .role-btn i {
+                font-size: 1.2rem;
+            }
+            
+            .demo-card {
+                margin-top: 1rem;
+            }
+            
+            .floating-book {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .navbar-brand {
+                font-size: 0.9rem !important;
+                max-width: 160px;
+            }
+            
+            .login-card {
+                margin: 0 0.5rem;
+            }
+            
+            .login-header h4 {
+                font-size: 1.3rem;
+            }
+            
+            .login-body {
+                padding: 1.5rem 1rem;
+            }
+            
+            .form-control {
+                padding: 0.6rem 0.8rem;
+            }
+            
+            .btn-login {
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+            }
+            
+            .demo-body {
+                padding: 1rem;
+            }
+        }
     </style>
 </head>
 <body>

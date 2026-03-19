@@ -191,6 +191,11 @@
                     </a>
                 </li>
                 <li class="nav-item">
+                    <a class="nav-link" href="${pageContext.request.contextPath}/admin/feedback">
+                        <i class="fas fa-comments me-2"></i>Feedback
+                    </a>
+                </li>
+                <li class="nav-item">
                     <a class="nav-link position-relative" href="${pageContext.request.contextPath}/admin/low-stock">
                         <i class="fas fa-exclamation-triangle me-2"></i>Low Stock Alerts
                         <c:if test="${lowStockCount > 0}">

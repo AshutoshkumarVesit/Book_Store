@@ -96,6 +96,99 @@
         
         .table thead { background: var(--cream); }
         .table thead th { color: var(--dark-brown); border-bottom: 2px solid #E8D5B5; }
+        
+        /* ===== RESPONSIVE STYLES ===== */
+        @media (max-width: 991.98px) {
+            .navbar-book {
+                padding: 0.8rem 1rem;
+            }
+            
+            .navbar-book .navbar-brand {
+                font-size: 1.3rem !important;
+                max-width: 280px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .navbar-book {
+                padding: 0.5rem 1rem;
+            }
+            
+            .navbar-book .navbar-brand {
+                font-size: 1rem !important;
+                max-width: 200px;
+            }
+            
+            .navbar-book .navbar-brand i {
+                display: none;
+            }
+            
+            .checkmark {
+                width: 80px;
+                height: 80px;
+            }
+            
+            .checkmark i {
+                font-size: 2.5rem;
+            }
+            
+            .success-card {
+                margin: 0 0.5rem;
+            }
+            
+            .success-card .card-body {
+                padding: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            .table {
+                font-size: 0.85rem;
+            }
+            
+            .btn {
+                padding: 0.6rem 1rem;
+                font-size: 0.9rem;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .navbar-book .navbar-brand {
+                font-size: 0.9rem !important;
+                max-width: 160px;
+            }
+            
+            .checkmark {
+                width: 70px;
+                height: 70px;
+                margin-bottom: 1.5rem;
+            }
+            
+            .checkmark i {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.3rem;
+            }
+            
+            .success-card .card-body {
+                padding: 1rem;
+            }
+            
+            .order-info-box {
+                padding: 1rem !important;
+            }
+            
+            .table {
+                font-size: 0.8rem;
+            }
+        }
     </style>
 </head>
 <body>

@@ -75,6 +75,7 @@
                                     <li><a class="dropdown-item" href="${pageContext.request.contextPath}/profile"><i class="fas fa-user me-2"></i>My Profile</a></li>
                                     <li><a class="dropdown-item" href="${pageContext.request.contextPath}/my-orders"><i class="fas fa-box me-2"></i>My Orders</a></li>
                                     <li><a class="dropdown-item" href="${pageContext.request.contextPath}/sell-book"><i class="fas fa-hand-holding-usd me-2"></i>Sell Old Books</a></li>
+                                    <li><a class="dropdown-item" href="${pageContext.request.contextPath}/feedback"><i class="fas fa-comments me-2"></i>Feedback</a></li>
                                     <li><hr class="dropdown-divider"></li>
                                     <li><a class="dropdown-item text-danger" href="${pageContext.request.contextPath}/logout"><i class="fas fa-sign-out-alt me-2"></i>Logout</a></li>
                                 </ul>

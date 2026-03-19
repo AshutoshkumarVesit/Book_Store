@@ -152,6 +152,32 @@ CREATE TABLE stock_alerts (
 );
 
 -- =====================================================
+-- FEEDBACK TABLE (User Experience & Book Suggestions)
+-- =====================================================
+CREATE TABLE feedback (
+    feedback_id INT PRIMARY KEY AUTO_INCREMENT,
+    user_id INT NOT NULL,
+    feedback_type ENUM('EXPERIENCE', 'BOOK_SUGGESTION') NOT NULL DEFAULT 'EXPERIENCE',
+    rating INT DEFAULT 0,
+    experience_comment TEXT,
+    suggested_book_title VARCHAR(255),
+    suggested_book_author VARCHAR(255),
+    suggested_book_description TEXT,
+    suggested_price DECIMAL(10,2) DEFAULT 0.00,
+    suggested_category VARCHAR(100),
+    status ENUM('PENDING', 'REVIEWED', 'ACTED') DEFAULT 'PENDING',
+    admin_response TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE
+);
+
+-- Create indexes for feedback table
+CREATE INDEX idx_feedback_user ON feedback(user_id);
+CREATE INDEX idx_feedback_type ON feedback(feedback_type);
+CREATE INDEX idx_feedback_status ON feedback(status);
+
+-- =====================================================
 -- SALES ANALYTICS VIEW
 -- =====================================================
 CREATE VIEW monthly_sales_view AS

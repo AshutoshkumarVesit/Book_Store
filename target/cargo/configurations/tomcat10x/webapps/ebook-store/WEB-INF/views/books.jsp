@@ -39,9 +39,37 @@
         
         .navbar-brand {
             font-family: 'Playfair Display', serif !important;
-            font-size: 2rem !important;
+            font-size: 1.5rem !important;
             font-weight: 700 !important;
             color: var(--golden) !important;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 350px;
+        }
+        
+        @media (max-width: 991.98px) {
+            .navbar-brand {
+                font-size: 1.2rem !important;
+                max-width: 250px;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .navbar-brand {
+                font-size: 1rem !important;
+                max-width: 180px;
+            }
+            .navbar-brand i {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .navbar-brand {
+                font-size: 0.9rem !important;
+                max-width: 150px;
+            }
         }
         
         .navbar-brand i {
@@ -368,6 +396,152 @@
             color: var(--cream);
         }
         
+        /* ===== RESPONSIVE STYLES ===== */
+        @media (max-width: 991.98px) {
+            .navbar {
+                padding: 0.8rem 1rem;
+            }
+            
+            .search-form {
+                width: 100%;
+                margin: 1rem 0;
+            }
+            
+            .search-form input {
+                min-width: auto !important;
+                width: 100%;
+            }
+            
+            .page-header {
+                padding: 1.5rem 0;
+            }
+            
+            .page-header h2 {
+                font-size: 1.5rem;
+            }
+            
+            .book-image-container {
+                height: 180px;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .navbar-collapse {
+                background: linear-gradient(135deg, var(--dark-brown) 0%, var(--primary-brown) 100%);
+                padding: 1rem;
+                border-radius: 0 0 12px 12px;
+                margin-top: 0.5rem;
+            }
+            
+            .navbar .nav-link {
+                padding: 0.75rem 1rem !important;
+                border-bottom: 1px solid rgba(218, 165, 32, 0.2);
+            }
+            
+            .search-form {
+                margin: 0.5rem 0 !important;
+            }
+            
+            .filter-sidebar {
+                margin-bottom: 1.5rem;
+            }
+            
+            .filter-toggle {
+                display: block;
+            }
+            
+            .page-header h2 {
+                font-size: 1.3rem;
+            }
+            
+            .page-header p {
+                font-size: 0.85rem;
+            }
+            
+            .book-image-container {
+                height: 160px;
+            }
+            
+            .book-card .card-body {
+                padding: 1rem;
+            }
+            
+            .book-card .card-title {
+                font-size: 0.9rem;
+            }
+            
+            .view-toggle-btns {
+                display: none !important;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .book-grid-container .col-md-4 {
+                flex: 0 0 50%;
+                max-width: 50%;
+                padding: 0.5rem;
+            }
+            
+            .book-image-container {
+                height: 140px;
+            }
+            
+            .book-card .card-body {
+                padding: 0.75rem;
+            }
+            
+            .book-card .card-title {
+                font-size: 0.85rem;
+                margin-bottom: 0.25rem;
+            }
+            
+            .book-card .text-muted {
+                font-size: 0.75rem;
+            }
+            
+            .book-card .btn-sm {
+                padding: 0.25rem 0.5rem;
+                font-size: 0.7rem;
+            }
+            
+            .book-card .btn-sm i {
+                margin-right: 0 !important;
+            }
+            
+            .book-card .btn-sm .btn-text {
+                display: none;
+            }
+            
+            .badge {
+                font-size: 0.6rem;
+                padding: 0.2em 0.4em;
+            }
+            
+            .pagination .page-link {
+                padding: 0.3rem 0.5rem;
+                font-size: 0.8rem;
+            }
+            
+            .filter-sidebar .card-body {
+                padding: 1rem;
+            }
+            
+            .filter-sidebar h6 {
+                font-size: 0.9rem;
+            }
+        }
+        
+        @media (max-width: 399.98px) {
+            .book-grid-container .col-md-4 {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+            
+            .book-image-container {
+                height: 180px;
+            }
+        }
+        
         /* Toast Notifications */
         .toast-container {
             z-index: 9999 !important;
@@ -451,6 +625,8 @@
                                 <ul class="dropdown-menu dropdown-menu-end">
                                     <li><a class="dropdown-item" href="${pageContext.request.contextPath}/profile"><i class="fas fa-user me-2"></i>My Profile</a></li>
                                     <li><a class="dropdown-item" href="${pageContext.request.contextPath}/my-orders"><i class="fas fa-box me-2"></i>My Orders</a></li>
+                                    <li><a class="dropdown-item" href="${pageContext.request.contextPath}/sell-book"><i class="fas fa-hand-holding-usd me-2"></i>Sell Books</a></li>
+                                    <li><a class="dropdown-item" href="${pageContext.request.contextPath}/feedback"><i class="fas fa-comments me-2"></i>Feedback</a></li>
                                     <li><hr class="dropdown-divider"></li>
                                     <li><a class="dropdown-item" href="${pageContext.request.contextPath}/logout"><i class="fas fa-sign-out-alt me-2"></i>Logout</a></li>
                                 </ul>
@@ -599,10 +775,20 @@
                                         <div class="book-image-container position-relative">
                                             <c:choose>
                                                 <c:when test="${not empty book.coverImage}">
-                                                    <img src="${pageContext.request.contextPath}/${book.coverImage}" 
-                                                         class="book-cover" 
-                                                         alt="${book.title}"
-                                                         onerror="this.src='https://via.placeholder.com/200x280/8B4513/ffffff?text=📚'">
+                                                    <c:choose>
+                                                        <c:when test="${book.coverImage.startsWith('http')}">
+                                                            <img src="${book.coverImage}" 
+                                                                 class="book-cover" 
+                                                                 alt="${book.title}"
+                                                                 onerror="this.src='https://via.placeholder.com/200x280/8B4513/ffffff?text=📚'">
+                                                        </c:when>
+                                                        <c:otherwise>
+                                                            <img src="${pageContext.request.contextPath}/${book.coverImage}" 
+                                                                 class="book-cover" 
+                                                                 alt="${book.title}"
+                                                                 onerror="this.src='https://via.placeholder.com/200x280/8B4513/ffffff?text=📚'">
+                                                        </c:otherwise>
+                                                    </c:choose>
                                                 </c:when>
                                                 <c:otherwise>
                                                     <img src="https://via.placeholder.com/200x280/8B4513/DAA520?text=${book.title}" 

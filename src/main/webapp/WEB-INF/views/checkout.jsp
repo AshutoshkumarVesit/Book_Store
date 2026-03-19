@@ -202,6 +202,86 @@
         .was-validated .form-select:invalid {
             border-color: #DC3545;
         }
+        
+        /* ===== RESPONSIVE STYLES ===== */
+        @media (max-width: 991.98px) {
+            .navbar {
+                padding: 0.8rem 1rem;
+            }
+            
+            .navbar-brand {
+                font-size: 1.3rem !important;
+                max-width: 280px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .navbar {
+                padding: 0.5rem 1rem;
+            }
+            
+            .navbar-brand {
+                font-size: 1rem !important;
+                max-width: 200px;
+            }
+            
+            .navbar-brand i {
+                display: none;
+            }
+            
+            .navbar-collapse {
+                background: linear-gradient(135deg, var(--dark-brown) 0%, var(--primary-brown) 100%);
+                padding: 1rem;
+                border-radius: 0 0 12px 12px;
+                margin-top: 0.5rem;
+            }
+            
+            .page-title {
+                font-size: 1.5rem;
+            }
+            
+            .checkout-card .card-body,
+            .summary-card .card-body {
+                padding: 1rem;
+            }
+            
+            .btn-primary {
+                padding: 0.8rem 1.5rem;
+                font-size: 0.95rem;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .navbar-brand {
+                font-size: 0.9rem !important;
+                max-width: 160px;
+            }
+            
+            .page-title {
+                font-size: 1.3rem;
+            }
+            
+            .checkout-card .card-header h5,
+            .summary-card .card-header h5 {
+                font-size: 1rem;
+            }
+            
+            .form-control, .form-select {
+                padding: 0.6rem 0.8rem;
+                font-size: 0.9rem;
+            }
+            
+            .form-label {
+                font-size: 0.85rem;
+            }
+            
+            .summary-card .table {
+                font-size: 0.85rem;
+            }
+        }
     </style>
 </head>
 <body>

@@ -133,6 +133,21 @@
                         <i class="fas fa-shopping-bag me-2"></i>Orders
                     </a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="${pageContext.request.contextPath}/admin/sell-requests">
+                        <i class="fas fa-hand-holding-usd me-2"></i>Sell Requests
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="${pageContext.request.contextPath}/admin/feedback">
+                        <i class="fas fa-comments me-2"></i>Feedback
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="${pageContext.request.contextPath}/admin/low-stock">
+                        <i class="fas fa-exclamation-triangle me-2"></i>Low Stock Alerts
+                    </a>
+                </li>
                 <li class="nav-item mt-3">
                     <hr style="border-color: rgba(218, 165, 32, 0.3);">
                 </li>

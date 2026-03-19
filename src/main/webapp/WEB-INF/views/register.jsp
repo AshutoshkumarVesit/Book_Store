@@ -356,6 +356,93 @@
         .is-invalid {
             border-color: #DC3545 !important;
         }
+        
+        /* ===== RESPONSIVE STYLES ===== */
+        @media (max-width: 991.98px) {
+            .navbar {
+                padding: 0.8rem 1rem;
+            }
+            
+            .navbar-brand {
+                font-size: 1.3rem !important;
+                max-width: 280px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            
+            .register-container {
+                padding: 1.5rem 0 2rem;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .navbar {
+                padding: 0.5rem 1rem;
+            }
+            
+            .navbar-brand {
+                font-size: 1rem !important;
+                max-width: 200px;
+            }
+            
+            .navbar-brand i {
+                display: none;
+            }
+            
+            .register-header {
+                padding: 1.5rem 1rem;
+            }
+            
+            .register-header h4 {
+                font-size: 1.4rem;
+            }
+            
+            .register-header .book-icon {
+                font-size: 2rem;
+            }
+            
+            .register-body {
+                padding: 1.5rem 1rem;
+            }
+            
+            .floating-book {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .navbar-brand {
+                font-size: 0.9rem !important;
+                max-width: 160px;
+            }
+            
+            .register-card {
+                margin: 0 0.5rem;
+            }
+            
+            .register-header h4 {
+                font-size: 1.2rem;
+            }
+            
+            .register-body {
+                padding: 1rem;
+            }
+            
+            .form-control {
+                padding: 0.6rem 0.8rem;
+                font-size: 0.9rem;
+            }
+            
+            .form-label {
+                font-size: 0.85rem;
+            }
+            
+            .btn-register {
+                padding: 0.8rem 1.5rem;
+                font-size: 0.95rem;
+            }
+        }
     </style>
 </head>
 <body>
